@@ -1,0 +1,304 @@
+[
+  {
+    "id": 1,
+    "name": "Kadhai Paneer",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer cubes cooked in spicy onion-tomato gravy with capsicum.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.cookwithmanali.com/wp-content/uploads/2014/06/Kadai-Paneer-Recipe.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Butter Chicken",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "description": "Creamy tomato gravy with tender chicken pieces.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/12/butter-chicken.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Masala Dosa",
+    "mealType": "BREAKFAST",
+    "type": "VEG",
+    "description": "Crispy rice crepe filled with spiced potato.",
+    "category": { "id": 2, "name": "South Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/07/masala-dosa-recipe.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Idli Sambar",
+    "mealType": "BREAKFAST",
+    "type": "VEG",
+    "description": "Steamed rice cakes served with hot sambar and chutney.",
+    "category": { "id": 2, "name": "South Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/idli-sambar.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Chicken Biryani",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "description": "Fragrant rice cooked with chicken and spices.",
+    "category": { "id": 3, "name": "Mughlai", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/mughlai.png" },
+    "dishType": "RICE",
+    "image": "https://www.cubesnjuliennes.com/wp-content/uploads/2020/01/Hyderabadi-Chicken-Biryani.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Veg Fried Rice",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Rice stir-fried with vegetables and soy sauce.",
+    "category": { "id": 4, "name": "Chinese", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/chinese.png" },
+    "dishType": "RICE",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2013/08/veg-fried-rice-recipe.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Chilli Chicken",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "description": "Spicy Indo-Chinese chicken with capsicum and onions.",
+    "category": { "id": 4, "name": "Chinese", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/chinese.png" },
+    "dishType": "CURRY",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/05/chilli-chicken-recipe.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Hakka Noodles",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Stir fried noodles with veggies and sauces.",
+    "category": { "id": 4, "name": "Chinese", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/chinese.png" },
+    "dishType": "NOODLES",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/hakka-noodles-recipe.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Palak Paneer",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Paneer in smooth spinach gravy.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/palak-paneer-500x500.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Rajma Chawal",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Red kidney beans in gravy served with rice.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/rajma-masala-recipe.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Paneer Butter Masala",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Rich buttery gravy with paneer cubes.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/01/paneer-butter-masala.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Dal Tadka",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "description": "Yellow dal tempered with ghee and spices.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/dal-tadka.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Fish Curry",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "description": "Tangy fish curry cooked with tamarind and spices.",
+    "category": { "id": 2, "name": "South Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png" },
+    "dishType": "CURRY",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/fish-curry.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Mysore Masala Dosa",
+    "mealType": "BREAKFAST",
+    "type": "VEG",
+    "description": "Spicy version of masala dosa with red chutney.",
+    "category": { "id": 2, "name": "South Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/mysore-masala-dosa.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Gobi Manchurian",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Crispy cauliflower tossed in tangy sauces.",
+    "category": { "id": 4, "name": "Chinese", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/chinese.png" },
+    "dishType": "STARTER",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/gobi-manchurian.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Paneer Tikka",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "description": "Grilled paneer marinated in yogurt and spices.",
+    "category": { "id": 1, "name": "North Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/north_indian.png" },
+    "dishType": "STARTER",
+    "image": "https://www.cookwithmanali.com/wp-content/uploads/2015/08/Paneer-Tikka-Recipe.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Chicken 65",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "description": "Spicy deep fried chicken snack.",
+    "category": { "id": 2, "name": "South Indian", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/south_indian.png" },
+    "dishType": "STARTER",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/chicken-65.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Pav Bhaji",
+    "mealType": "SNACK",
+    "type": "VEG",
+    "description": "Spicy mashed vegetable curry with buttered pav.",
+    "category": { "id": 5, "name": "Street Food", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/street_food.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/pav-bhaji-recipe.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Pani Puri",
+    "mealType": "SNACK",
+    "type": "VEG",
+    "description": "Crispy puris filled with spicy water and potatoes.",
+    "category": { "id": 5, "name": "Street Food", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/street_food.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/pani-puri.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Vada Pav",
+    "mealType": "SNACK",
+    "type": "VEG",
+    "description": "Mumbai-style potato fritter in a pav bun.",
+    "category": { "id": 5, "name": "Street Food", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/street_food.png" },
+    "dishType": "SNACK",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/vada-pav.jpg"
+  },
+
+  {
+    "id": 21,
+    "name": "Gulab Jamun",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Deep fried milk balls soaked in sugar syrup.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/gulab-jamun.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Rasgulla",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Soft cheese balls in light sugar syrup.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/rasgulla.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Jalebi",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Crispy spirals soaked in sugar syrup.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/jalebi.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Ice Cream Sundae",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Layers of ice cream, nuts, and chocolate sauce.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/06/ice-cream-sundae.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Falooda",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Cold dessert with noodles, sabja seeds, and ice cream.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/05/falooda.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Kheer",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Rice pudding cooked with milk and sugar.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/kheer.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Carrot Halwa",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Sweet carrot pudding with ghee and dry fruits.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.vegrecipesofindia.com/wp-content/uploads/2021/06/gajar-ka-halwa.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Brownie with Ice Cream",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Warm brownie topped with vanilla ice cream.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/06/brownie-ice-cream.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Cheesecake",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Creamy cheesecake with biscuit base.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/06/cheesecake.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Fruit Salad",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "description": "Seasonal fruits mixed with cream.",
+    "category": { "id": 6, "name": "Desserts", "image": "https://storage.googleapis.com/chefkartimages/customer_app_assets/star_chef/desserts.png" },
+    "dishType": "SWEET",
+    "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/06/fruit-salad.jpg"
+  }
+]
